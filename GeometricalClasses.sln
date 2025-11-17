@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tut2_s20123", "Tut2_s20123\Tut2_s20123.csproj", "{CA848A33-261B-4A93-8167-3160E5C24647}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tut2_s20123_Tests", "Tut2_s20123_Tests\Tut2_s20123_Tests.csproj", "{8A91FB15-9714-4331-A4D4-E2CD0C6DA787}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA848A33-261B-4A93-8167-3160E5C24647}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA848A33-261B-4A93-8167-3160E5C24647}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA848A33-261B-4A93-8167-3160E5C24647}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA848A33-261B-4A93-8167-3160E5C24647}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A91FB15-9714-4331-A4D4-E2CD0C6DA787}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A91FB15-9714-4331-A4D4-E2CD0C6DA787}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A91FB15-9714-4331-A4D4-E2CD0C6DA787}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A91FB15-9714-4331-A4D4-E2CD0C6DA787}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

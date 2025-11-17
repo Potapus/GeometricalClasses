@@ -1,0 +1,28 @@
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.exe
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.deps.json
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.runtimeconfig.json
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.dll
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.pdb
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.AssemblyInfoInputs.cache
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.AssemblyInfo.cs
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.csproj.CoreCompileInputs.cache
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.dll
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\refint\Tut2_s20123.dll
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.pdb
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.genruntimeconfig.cache
+C:\Users\aliem\RiderProjects\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\ref\Tut2_s20123.dll
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.exe
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.deps.json
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.runtimeconfig.json
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.dll
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\bin\Debug\net9.0\Tut2_s20123.pdb
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.AssemblyInfoInputs.cache
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.AssemblyInfo.cs
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.csproj.CoreCompileInputs.cache
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.dll
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\refint\Tut2_s20123.dll
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.pdb
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\Tut2_s20123.genruntimeconfig.cache
+C:\Users\aliem\Desktop\okul\PJATK\3.1\BYT\Task3\Part I\GeometricalClasses\Tut2_s20123\obj\Debug\net9.0\ref\Tut2_s20123.dll
